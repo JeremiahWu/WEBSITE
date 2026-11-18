@@ -200,3 +200,6 @@ server-deploy-key
 /screenshots/
 /artifacts/
 /*-preview.png
+
+# Generated installer sidecars if copied from release builds
+/public/downloads/**/*.blockmap

@@ -63,3 +63,101 @@
 @media(prefers-reduced-motion:reduce){.home-hero-background video{display:none}}
 
 @media(max-width:700px){.home-device-scene{min-height:362px}.scene-desktop .home-device{width:min(374px,calc(100% - 32px))}}
+
+.home-launch {
+  margin-block: 24px;
+  border-radius: 28px;
+  background: #101a2b;
+  background-image: linear-gradient(90deg, #101a2b 20%, #101a2bf2 42%, #101a2b14 100%),
+    url("/images/app-launch-skyline.webp");
+  background-position: center, right center;
+  background-size: cover, auto 100%;
+  background-repeat: no-repeat;
+  color: #fff5e5;
+}
+
+.home-launch-content {
+  max-width: 600px;
+  padding: clamp(30px, 5vw, 60px);
+}
+
+.home-launch-brand,
+.home-launch-date {
+  color: #ffdfaa;
+  font-weight: 650;
+  letter-spacing: .03em;
+}
+
+.home-launch-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.home-launch-brand span {
+  border: 1px solid #ffdfaa70;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+.home-launch h2 {
+  margin-block: 12px;
+  font-size: clamp(34px, 5vw, 60px);
+  font-weight: 750;
+  line-height: 1.12;
+}
+
+.home-launch-date {
+  font-size: clamp(16px, 2.2vw, 23px);
+}
+
+.home-launch-products,
+.home-launch-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  letter-spacing: 0;
+}
+
+.home-launch-products {
+  margin-top: 24px;
+  font-size: 15px;
+}
+
+.home-launch-features {
+  margin-top: 8px;
+  color: #e0e6ef;
+  font-size: 13px;
+}
+
+.home-launch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: #ffdfaa;
+  color: #101a2b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.home-page .home-launch-link:hover {
+  background: #fff5e5;
+  color: #101a2b;
+}
+
+@media (max-width: 700px) {
+  .home-launch {
+    width: calc(100% - 32px);
+    margin-block: 16px;
+    background-image: linear-gradient(0deg, #101a2b 25%, #101a2be6 68%, #101a2b66),
+      url("/images/app-launch-skyline.webp");
+    background-position: center, center top;
+    background-size: cover, auto 74%;
+  }
+}

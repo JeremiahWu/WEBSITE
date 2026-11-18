@@ -6,7 +6,7 @@
 
 ## 重新生成
 
-1. LabStudio 执行 `npm run package:mac`、`npm run package:win`、`npm run package:linux`。脚本固定正式 API 和 WebSocket 地址。
+1. LabStudio 先执行 `npm run build:xiaohaus -- mac`、`npm run build:xiaohaus -- win`、`npm run build:xiaohaus -- linux`。为 Unity Editor 安装所需的平台构建模块。再执行 `npm run package:mac`、`npm run package:win`、`npm run package:linux`。脚本固定正式 API 和 WebSocket 地址。
 2. LabApps 执行 `python3 scripts/package-android.py`。使用本机 Android SDK、JDK 和 `scripts/.run/` 下的持久发布签名。
 3. WEBSITE 执行：
 
@@ -23,6 +23,6 @@ npm run build
 
 Android 发布密钥和密码分别保存在 LabApps 的 `scripts/.run/android-release.p12` 和 `android-release-password.txt`，权限 600，目录权限 700，均被 Git 忽略。应私下备份并在后续版本持续使用同一密钥；不要将它们放入网站目录或镜像。桌面包尚无发布者证书签名／Apple 公证，Windows/Linux 原生 GUI 安装运行需对应设备复核。
 
-所有发布包固定连接 `https://api.laowu.cafe`。2026-11-01 本次检查该域名的 `/api/v1/blog/articles` 返回 HTTP 404 HTML，未返回 CORE JSON；正式账号、博客、AI 与聊天还需服务器的 CORE 和 FRP 转发恢复。下载文件和网站部署与 API 转发是独立步骤。
+所有发布包固定连接 `https://api.laowu.cafe`。发布后可用 `/api/v1/client/status` 验证客户端 API 入口。下载文件和网站部署与 API 转发是独立步骤。
 
 生产预览若使用 standalone，请复制 public 和 .next/static 到输出目录，不要创建指回源码目录的软链接。Next.js 14 的构建清理会跟随目录软链接；scripts/prepare-build.mjs 会在构建前移除这类危险连接，构建后还会再次检查全部安装包校验值。

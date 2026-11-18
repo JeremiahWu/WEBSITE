@@ -39,10 +39,12 @@ export default function AppDownload() {
                       {platform.url && <p>v{platform.version} · {(platform.bytes / 1024 / 1024).toFixed(1)} MB</p>}
                     </div>
                     {platform.url ? (
-                      <a href={platform.url} download className="home-download-button" aria-label={`下载${app.name} ${platform.name} 版`}>
-                        下载 <span aria-hidden="true">↓</span>
+                      <a className="home-download-button" href={`${platform.url}?v=${platform.sha256.slice(0, 12)}`} download>
+                        下载
                       </a>
-                    ) : <button type="button" disabled>暂未开放</button>}
+                    ) : (
+                      <button type="button" disabled>暂未开放</button>
+                    )}
                   </li>
                 ))}
               </ul>
