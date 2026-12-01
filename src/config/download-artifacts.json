@@ -1,32 +1,32 @@
 {
   "windows": {
     "url": "/downloads/labstudio/windows/LabStudio-Setup.exe",
-    "version": "1.0.0",
-    "bytes": 161120702,
-    "sha256": "41644d46398723df44bcbd9f8a5980fec6e77136ff33c159d11e55d7a87cd64c"
+    "version": "1.0.1",
+    "bytes": 161122619,
+    "sha256": "2ea7f6acc757baa3a256d31ae00e43e919e6a3a3ebf78da3cf754dcbe3bdaca8"
   },
   "macArm": {
     "url": "/downloads/labstudio/macos/LabStudio-arm64.dmg",
-    "version": "1.0.0",
-    "bytes": 195616427,
-    "sha256": "fc26c58b0a7e3f8bdbaa672cdbc898a3bcfb3c3f03b80dc38557ea9bcecc182a"
+    "version": "1.0.1",
+    "bytes": 195624836,
+    "sha256": "e1d15ba01b8a354fbf210f574105f79a3ea6f38b3d10e773f08e58390cbe1fc6"
   },
   "macIntel": {
     "url": "/downloads/labstudio/macos/LabStudio-x64.dmg",
-    "version": "1.0.0",
-    "bytes": 202598497,
-    "sha256": "c732ff86acf71fc6c8a15a75e73e1766c44f9e98b09713980ac1bfd1d7d9bc84"
+    "version": "1.0.1",
+    "bytes": 202596338,
+    "sha256": "62d2cd5e559f7018b8a757382c8dbcf7aef4ac5ad90ea79461c52e6558f0cc1f"
   },
   "linux": {
     "url": "/downloads/labstudio/linux/LabStudio-x64.AppImage",
-    "version": "1.0.0",
-    "bytes": 191409802,
-    "sha256": "7d8b0954813fc0918f74e9106002010e6a3cc268d358246eb9211e9d80b9b38e"
+    "version": "1.0.1",
+    "bytes": 191413093,
+    "sha256": "ce39bad3d5b4e1598765ff9515817a3bc26e9aa3223ebba76feda4909bdd2897"
   },
   "android": {
     "url": "/downloads/labapps/android/LabApps.apk",
-    "version": "1.0",
-    "bytes": 22980486,
-    "sha256": "4315454a0b3642a2eb50f52e7c7bfe14104f69617449708b958a93da67fc83f6"
+    "version": "1.0.1",
+    "bytes": 22996870,
+    "sha256": "ff2c84a2edaa473ef73a3706de2be07b33a24e324b502f103a17b40cd1d9da0f"
   }
 }

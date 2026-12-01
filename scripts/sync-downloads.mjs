@@ -10,12 +10,15 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const studio = resolve(process.env.LABSTUDIO_DIR || resolve(root, '../../应用软件/LabStudio'));
 const apps = resolve(process.env.LABAPPS_DIR || resolve(root, '../../应用软件/LabApps'));
 const { version } = JSON.parse(await readFile(resolve(studio, 'package.json'), 'utf8'));
+const { elements: [{ versionName: androidVersion }] } = JSON.parse(
+  await readFile(resolve(apps, 'composeApp/build/outputs/apk/release/output-metadata.json'), 'utf8')
+);
 const items = [
   ['windows', studio, `release/LabStudio-${version}-win-x64.exe`, 'labstudio/windows', 'LabStudio-Setup.exe', version],
   ['macArm', studio, `release/LabStudio-${version}-mac-arm64.dmg`, 'labstudio/macos', 'LabStudio-arm64.dmg', version],
   ['macIntel', studio, `release/LabStudio-${version}-mac-x64.dmg`, 'labstudio/macos', 'LabStudio-x64.dmg', version],
   ['linux', studio, `release/LabStudio-${version}-linux-x86_64.AppImage`, 'labstudio/linux', 'LabStudio-x64.AppImage', version],
-  ['android', apps, 'release/LabApps-1.0-android.apk', 'labapps/android', 'LabApps.apk', '1.0'],
+  ['android', apps, `release/LabApps-${androidVersion}-android.apk`, 'labapps/android', 'LabApps.apk', androidVersion],
 ];
 // Check all inputs before replacing any published file.
 for (const [, repo, source] of items) {
